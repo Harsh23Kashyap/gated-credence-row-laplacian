@@ -1,0 +1,5 @@
+# Structural numbers: arXiv id and version, 404 page
+2606.24095
+2
+404
+4.0

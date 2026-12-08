@@ -1,0 +1,210 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/rerun-extension/progress.jsonl": "4ce3cb4a510c5dc24da4c0b305603e96ca6c23b3ead9e04a784e892f6a080a01",
+  "results/rerun-extension/r100.json": "f629bce9fe71d4005b8ebcc24be1433a7ebe5be3fd592c2a9201508776bd80ad",
+  "results/rerun-extension/r101.json": "9ea9f22f86c0428a6bb4a0b6eb7d94d9ea5b0e44acc5f90a0142dc88460d3f46",
+  "results/rerun-extension/r102.json": "3b868d2711846dbc206d914ef5d1e79da31cad13734638188c84156c27c257cd",
+  "results/rerun-extension/r103.json": "ae5ea70211f1b0bcdc1678b1979a014d81b9698e960989f8432c4a7c5917cbf0",
+  "results/rerun-extension/r104.json": "8782b95c11ee645dde8cb17442dd5da5c8335bd785aba662fd634d2ecc338fcc",
+  "results/rerun-extension/r105.json": "a104fdea2b72e2ffd4a5ca428115f428940f7c5ca0f003b4f6ecb1daddff2abe",
+  "results/rerun-extension/r106.json": "4aef30c1c0006637e70381ffed3480a3a50be4d704559b65a2c020758d58b2c3",
+  "results/rerun-extension/r107.json": "99d24c2e1d13027c8e29fecfd3cfd528ddf2c814b0fb61f5d2b259109bfbe439",
+  "results/rerun-extension/r108.json": "ab7c3943c60515bba667cd0dfc4e06788d6b40408f5111d66163fe069ce810a8",
+  "results/rerun-extension/r109.json": "a489472f5553962416c69e12a0e0fa7b6d47acbc8ccdcba514f53962cd8cf65c",
+  "results/rerun-extension/receipt-r100.json.gz": "004e2a85e17a6b6494beee80c0692afab6792167d2094a268c7b61126f461c31",
+  "results/rerun-extension/receipt-r101.json.gz": "c78b1c8b7071877dc08e454fd2feb76de2910fd00bc10a46410f84e6485746b7",
+  "results/rerun-extension/receipt-r102.json.gz": "a681fb5d623dada5e2c6759d45f5c12ae23a51ae41bf8b89d20d1abc0a898ca1",
+  "results/rerun-extension/receipt-r103.json.gz": "52a6001a5e47266b50fe7fc5f0ae296ed6b7f32457d84e785d7109f3b60dc539",
+  "results/rerun-extension/receipt-r104.json.gz": "b35ac5eb624b2b1a8529a06d8ecceb68d46c6864425411bcf139d39728e7266c",
+  "results/rerun-extension/receipt-r105.json.gz": "dce817567491537289599b8397988b584752405b8ef09ef1efeec1e80ecf459d",
+  "results/rerun-extension/receipt-r106.json.gz": "7656564dcda9e3e4444cc05ff4fb25a86aa89d2a12792734d6965539cbddd35c",
+  "results/rerun-extension/receipt-r107.json.gz": "0031fef6173ffb927ec46e5f5ca25dbe34d998e40848e0efe0049cdaacd26834",
+  "results/rerun-extension/receipt-r108.json.gz": "988405860fbeb6077b2c2b68e4b10ea2d767ded47bc92e8c4daf30d31c7f705f",
+  "results/rerun-extension/receipt-r109.json.gz": "f847cd78af616f9aa3f459ef2ed8ab477a1304764885691dd650d697471a4986",
+  "results/extension-summary.json": "9a1b4d15ad32e3b70c0d4a00804606212225084dcb6d3ef9dcadb5fe24c7ae0e",
+  "PROTOCOL.md": "1dd4baff7a2fe98771006168856fab572db1a9a1fd1111cf9004ed1d5305c83b"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "hash: 8 sealed files match results/freeze.json",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "membership: ids are exactly 100..109",
+   "ok": true,
+   "detail": "found [100, 101, 102, 103, 104, 105, 106, 107, 108, 109]"
+  },
+  {
+   "name": "identity: realization_id matches file name",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "design: N = 5000, p = 0.01, hub fraction 0.2",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "split: each realization has the 24 (point, Laplacian, p_s) cells once",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "design: rho = -0.4 in every cell",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "design: b* reported at x in {0.05, 0.1, 0.15, 0.2}",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "identity: settled flag equals |b(T) - b(2T)| < 1e-6",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "range: hub weight share and admission rates in [0, 1]",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "pairing: both Laplacians see the same admitted ties (same A_IN)",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "name": "hash: each r*.json equals its receipt stdout, exit 0, matching --rid",
+   "ok": true,
+   "detail": "bad ids []"
+  },
+  {
+   "name": "hash: worker hash in receipts equals the sealed src/gated_runs.py",
+   "ok": true,
+   "detail": "{'78ac4a9b5f3e7ba167303866888af021bbd5110c286f312338c3c2f96a71e379'}"
+  },
+  {
+   "name": "progress: 10 lines, ids 100..109, all ok",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "recompute: every summary count, mean, interval and sign count within 1e-12",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "summary realizations list is 100..109",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "primary endpoint: protocol outcome is 'held'",
+   "ok": true,
+   "detail": "held"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap the payloads of r100 and r101",
+   "rejected": true,
+   "failed_checks": [
+    "identity: realization_id matches file name",
+    "hash: each r*.json equals its receipt stdout, exit 0, matching --rid"
+   ],
+   "caught_without_receipts": true
+  },
+  {
+   "name": "reorder: swap the b* vectors of two cells in r104",
+   "rejected": true,
+   "failed_checks": [
+    "hash: each r*.json equals its receipt stdout, exit 0, matching --rid",
+    "recompute: every summary count, mean, interval and sign count within 1e-12"
+   ],
+   "caught_without_receipts": true
+  },
+  {
+   "name": "score change: F/row p_s=1 b*(0.2) in r104 + 0.01",
+   "rejected": true,
+   "failed_checks": [
+    "hash: each r*.json equals its receipt stdout, exit 0, matching --rid",
+    "recompute: every summary count, mean, interval and sign count within 1e-12"
+   ],
+   "caught_without_receipts": true
+  },
+  {
+   "name": "membership change: r109 replaced by an id outside the cohort",
+   "rejected": true,
+   "failed_checks": [
+    "membership: ids are exactly 100..109"
+   ],
+   "caught_without_receipts": true
+  },
+  {
+   "name": "label flip: Laplacian labels swapped for E, p_s=1 in r104",
+   "rejected": true,
+   "failed_checks": [
+    "hash: each r*.json equals its receipt stdout, exit 0, matching --rid",
+    "recompute: every summary count, mean, interval and sign count within 1e-12"
+   ],
+   "caught_without_receipts": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "delta_x0.2_E_row": {
+    "n": 10,
+    "mean": 2.224882882145387,
+    "sd": 0.039643553150922564,
+    "ci95": [
+     2.1965235926216593,
+     2.2532421716691147
+    ],
+    "half_width": 0.028359289523727564,
+    "n_positive": 10,
+    "n_negative": 0
+   },
+   "delta_x0.2_F_row": {
+    "n": 10,
+    "mean": -1.1437553461577576,
+    "sd": 0.02164603112084419,
+    "ci95": [
+     -1.1592399840069094,
+     -1.1282707083086059
+    ],
+    "half_width": 0.01548463784915182,
+    "n_positive": 0,
+    "n_negative": 10
+   },
+   "E_row_minus_unnormalized": {
+    "n": 10,
+    "mean": -0.07500988584164955,
+    "sd": 0.010846230763871789,
+    "ci95": [
+     -0.08276881192233672,
+     -0.06725095976096239
+    ],
+    "half_width": 0.007758926080687163,
+    "n_positive": 0,
+    "n_negative": 10
+   },
+   "F_row_minus_unnormalized": {
+    "n": 10,
+    "mean": -0.20351552009557441,
+    "sd": 0.002580739781924697,
+    "ci95": [
+     -0.20536167012108747,
+     -0.20166937007006136
+    ],
+    "half_width": 0.0018461500255130595,
+    "n_positive": 0,
+    "n_negative": 10
+   },
+   "outcome": "held"
+  }
+ }
+}

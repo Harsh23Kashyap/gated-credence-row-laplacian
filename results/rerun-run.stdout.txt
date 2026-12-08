@@ -1,0 +1,2 @@
+{"label": "rerun-extension", "n": 10, "failures": 0, "cache_dir": "environment/rerun-cache"}
+exit=0

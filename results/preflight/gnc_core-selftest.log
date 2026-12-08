@@ -1,0 +1,2 @@
+gnc_core: all self-tests passed
+../../environment/.venv/bin/python gnc_core.py  1.16s user 0.30s system 4% cpu 34.740 total

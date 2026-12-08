@@ -1,0 +1,111 @@
+{
+ "paper": {
+  "title": "Regimes of Influence under Trust-Distrust Gating",
+  "version": "arXiv 2606.24095v2",
+  "url": "https://arxiv.org/abs/2606.24095",
+  "pdf_sha256": "58efee8918e3003fcd1b688e0752273b11e73e48692f73f59d6445fa7608668b"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "2.3 Mechanisms of regime-dependent belief reversal (Fig. 3, Fig. 4 text)",
+  "2.4 Regime-dependent hub-periphery reversal in empirical networks (text only)",
+  "3 Discussion (including Scope and future directions)",
+  "4 Methods and Materials (4.1 to 4.3, all subsections)",
+  "Author contributions"
+ ],
+ "pages_total": 31,
+ "pages_read": 20,
+ "pages_skimmed": 11,
+ "pages_read_list": [
+  1,
+  2,
+  3,
+  9,
+  10,
+  11,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27
+ ],
+ "pages_skimmed_list": [
+  4,
+  5,
+  6,
+  7,
+  8,
+  12,
+  13,
+  28,
+  29,
+  30,
+  31
+ ],
+ "figures_total": 6,
+ "figures_inspected": [
+  "Fig. 3 (rendered from figures/Fig03-EF-bvsps-ER-img.pdf as an image; panels a and b)"
+ ],
+ "code": {
+  "repo": "https://github.com/RahaMasoumi/Gated-Network-Credence",
+  "commit": "e9c458d2bf1830a29cabc4b01c1ae601f1ce4508",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "Code/Long-run consensus belief/run_trends.py",
+    "lines": 144
+   },
+   {
+    "path": "README.md",
+    "lines": 80
+   },
+   {
+    "path": "Data/README.md (provenance and schema sections)",
+    "lines": 90
+   },
+   {
+    "path": "Code/Long-run consensus belief/README.md (runtime section)",
+    "lines": 20
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "anc/Supplementary_Information.pdf",
+   "reason": "23-page SI not read at express depth; the 1D net-trust-only comparison (Appendix trend_1D_case) lives there and is cited, not checked"
+  },
+  {
+   "path": "Code/phase-diagram/",
+   "reason": "Fig. 1 and Fig. 2 are not the reproduced result"
+  },
+  {
+   "path": "Code/Spectral characterization of long run influence/",
+   "reason": "Fig. 4 is not the reproduced result"
+  },
+  {
+   "path": "Data/*.ipynb, Data/*.csv",
+   "reason": "empirical networks not used by the primary run"
+  },
+  {
+   "path": "Code/Long-run consensus belief/gnc_core.py",
+   "reason": "only the function list was read (lines 25-31 imports and def lines); the functions called by run_trends.py must be read before the run stage"
+  }
+ ],
+ "open_questions": [
+  "Exact b* values in Fig. 3(a) are read off the plot, not given in text; tolerance must allow for reading error",
+  "Does the sign reversal hold at N = 2000 with p raised to keep mean degree near 50, or should N stay 5000 with fewer realizations?",
+  "run_trends.py hardcodes N, P_EDGE and N_REAL as module constants; a scaled run needs a wrapper that sets them without editing the upstream file",
+  "Laptop time per realization is unmeasured; the 25 s figure is the authors' cluster timing"
+ ]
+}

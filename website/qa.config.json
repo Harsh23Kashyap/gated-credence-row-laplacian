@@ -1,0 +1,89 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "regimes-of-influence-log"
+ ],
+ "steps": [
+  {
+   "name": "choose realization 104",
+   "actions": [
+    {
+     "select": [
+      "#real-select",
+      "104"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#evidence caption",
+      "Realization 104, point F"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "switch to point E",
+   "actions": [
+    {
+     "click": "[data-point=E]"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#evidence caption",
+      "point E"
+     ]
+    },
+    {
+     "count": [
+      "#evidence tbody tr",
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open the paper disclosure",
+   "actions": [
+    {
+     "click": ".disclosures details:first-child summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": ".disclosures details:first-child p"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "minTabStops": 8,
+ "colorSchemes": [
+  "dark"
+ ]
+}

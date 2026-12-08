@@ -1,0 +1,42 @@
+{
+ "label": "clean rerun",
+ "environment": "locked environment/.venv reused (no rebuild); python -B -s, PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, PYTHONPYCACHEPREFIX and XDG_CACHE_HOME at a new empty directory (environment/rerun-cache, 0 files after the run), minimal env, single-threaded BLAS",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- ./environment/.venv/bin/python -B ./scripts/rerun_clean.py",
+  "python3 -B validate/compare_rerun.py"
+ ],
+ "rerun_dir": "results/rerun-extension",
+ "realizations": "10 of 10 ok (ids 100 to 109), methods: row-normalized and unnormalized (control)",
+ "compared": [
+  "r*.json:realization_id,N,p_edge,hub_fraction",
+  "cells[*].K",
+  "cells[*].settled",
+  "cells[*].n_admitted",
+  "cells[*].b_star[x]",
+  "cells[*].hub_weight_share",
+  "cells[*].hub_source_admit_rate",
+  "cells[*].other_source_admit_rate",
+  "cells[*].drift"
+ ],
+ "excluded_fields": [
+  "seconds",
+  "receipt seconds",
+  "progress seconds"
+ ],
+ "tolerances": {
+  "exact": [
+   "K",
+   "settled",
+   "n_admitted"
+  ],
+  "b_star (absolute)": 1e-09,
+  "hub_weight_share (absolute)": 1e-09,
+  "hub_source_admit_rate (absolute)": 1e-09,
+  "other_source_admit_rate (absolute)": 1e-09,
+  "drift (absolute)": 1e-09
+ },
+ "n_b_star_values_compared": 960,
+ "max_abs_b_star_difference": 4.474198789239381e-14,
+ "matched": true,
+ "differences": []
+}

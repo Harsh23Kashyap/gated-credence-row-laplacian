@@ -1,0 +1,2634 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "The E/F sign reversal held under the row-normalized Laplacian on 10 of 10 evaluation realizations (ids 100 to 109; Erdos-Renyi, N = 5000, p = 0.01, rho = -0.4, x = 0.2).",
+   "display_values": [
+    "10",
+    "100",
+    "109",
+    "5000",
+    "0.01",
+    "-0.4",
+    "0.2"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "In E, Delta = b*(p_s = 1) minus b*(p_s = 0.05) had mean 2.225, 95% interval 2.197 to 2.253, positive in 10 of 10 realizations.",
+   "display_values": [
+    "1",
+    "0.05",
+    "2.225",
+    "95",
+    "2.197",
+    "2.253",
+    "10"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "In F, Delta had mean -1.144, 95% interval -1.159 to -1.128, negative in 10 of 10 realizations.",
+   "display_values": [
+    "-1.144",
+    "95",
+    "-1.159",
+    "-1.128",
+    "10"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "Both half-widths (0.028 and 0.015) are under the registered precision floor of 0.1, so the outcome by the protocol is held.",
+   "display_values": [
+    "0.028",
+    "0.015",
+    "0.1"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Control, the paper's unnormalized Laplacian on the same realizations: E mean 2.300, 95% interval 2.271 to 2.329; F mean -0.940, 95% interval -0.957 to -0.924; expected sign in 10 of 10 each.",
+   "display_values": [
+    "2.300",
+    "95",
+    "2.271",
+    "2.329",
+    "-0.940",
+    "-0.957",
+    "-0.924",
+    "10"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "Paired row-normalized minus unnormalized: E -0.075 (interval -0.083 to -0.067), inside the plus or minus 0.2 equivalence margin; F -0.204 (interval -0.205 to -0.202), outside it, so the row-normalized F effect is about 0.2 larger in magnitude.",
+   "display_values": [
+    "-0.075",
+    "-0.083",
+    "-0.067",
+    "0.2",
+    "-0.204",
+    "-0.205",
+    "-0.202"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "In F the hubs' (top 20% by degree) share of the long-run weight vector fell from 0.246 to 0.002 (row-normalized) and from 0.205 to 0.002 (unnormalized) as p_s went from 0.05 to 1; hub-sourced tie admission fell from 0.480 to 0.005.",
+   "display_values": [
+    "20",
+    "0.246",
+    "0.002",
+    "0.205",
+    "0.05",
+    "1",
+    "0.480",
+    "0.005"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "In E the row-normalized hub weight share rose from 0.272 to 0.738 and hub-sourced admission rose from 0.377 to 0.970.",
+   "display_values": [
+    "0.272",
+    "0.738",
+    "0.377",
+    "0.970"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A fresh baseline on the paper's code (realizations 0 to 9) matched Fig. 3(a) at rho = -0.4: Delta +2.339 in E and -0.958 in F, expected sign in 10 of 10 each, and all 8 levels at p_s = 1 within 0.08 of the plot reading against a 0.25 tolerance.",
+   "display_values": [
+    "0",
+    "9",
+    "3",
+    "-0.4",
+    "+2.339",
+    "2.339",
+    "-0.958",
+    "10",
+    "8",
+    "1",
+    "0.08",
+    "0.25"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "Settled in 60 of 60 cells per arm and K = 1 (one reach, the paper's condition for global consensus) in 60 of 60.",
+   "display_values": [
+    "60",
+    "1"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "An independent standard-library validator passed 16 of 16 checks, recomputed every mean, interval and sign count within 1e-12, and rejected 5 of 5 deliberate corruptions.",
+   "display_values": [
+    "16",
+    "1e-12",
+    "5"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "A clean rerun of ids 100 to 109 under both Laplacians reproduced 960 of 960 b* values within 1e-9 (largest difference 4.5e-14), and K, settled flag and admitted-tie count exactly in 240 of 240 cells.",
+   "display_values": [
+    "100",
+    "109",
+    "960",
+    "1e-9",
+    "4.5e-14",
+    "240"
+   ]
+  },
+  {
+   "id": "C13",
+   "text": "Limits: one rho (-0.4), one topology (Erdos-Renyi), points E and F only, 10 evaluation realizations against the paper's 100, horizon T = 40 for the row-normalized arm against T = 10 for the unnormalized arm, and one disclosed look at the row-normalized arm on a 1000-node smoke graph before the seal.",
+   "display_values": [
+    "-0.4",
+    "10",
+    "100",
+    "40",
+    "1000"
+   ]
+  }
+ ],
+ "realizations": [
+  {
+   "id": 100,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.2839444383108832,
+        "hub_weight_share": 0.271346299756249,
+        "hub_source_admit_rate": 0.37612461603230785,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.37027282693323615,
+        "hub_weight_share": 0.28878570566471734,
+        "hub_source_admit_rate": 0.398671510766688,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.1614744989146755,
+        "hub_weight_share": 0.44805332312774376,
+        "hub_source_admit_rate": 0.6078617872234263,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 2.0248143169068284,
+        "hub_weight_share": 0.618107815203298,
+        "hub_source_admit_rate": 0.8254876584597634,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.512042719638588,
+        "hub_weight_share": 0.7238852250949306,
+        "hub_source_admit_rate": 0.9490745793897057,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.588962110927056,
+        "hub_weight_share": 0.7442920781722051,
+        "hub_source_admit_rate": 0.9705923627461681,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       }
+      ],
+      "delta": 2.305017672616173
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.0790371053070949,
+        "hub_weight_share": 0.22849232813648954,
+        "hub_source_admit_rate": 0.37612461603230785,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.15828717247126464,
+        "hub_weight_share": 0.2448157950093764,
+        "hub_source_admit_rate": 0.398671510766688,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.938673654465766,
+        "hub_weight_share": 0.4051686373106061,
+        "hub_source_admit_rate": 0.6078617872234263,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.840377272272442,
+        "hub_weight_share": 0.5860399744323253,
+        "hub_source_admit_rate": 0.8254876584597634,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.3687313462978254,
+        "hub_weight_share": 0.7011625906972845,
+        "hub_source_admit_rate": 0.9490745793897057,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.452277530765533,
+        "hub_weight_share": 0.723138785667872,
+        "hub_source_admit_rate": 0.9705923627461681,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89218
+       }
+      ],
+      "delta": 2.373240425458438
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.16120636589713994,
+        "hub_weight_share": 0.24489208671209453,
+        "hub_source_admit_rate": 0.4794879391265027,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.10329875717285934,
+        "hub_weight_share": 0.23396332351969404,
+        "hub_source_admit_rate": 0.4588745263748772,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.4453956221351562,
+        "hub_weight_share": 0.12339071030835891,
+        "hub_source_admit_rate": 0.2505106575398001,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.8895651850381735,
+        "hub_weight_share": 0.02666328532722215,
+        "hub_source_admit_rate": 0.059017978263920294,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.986734350516238,
+        "hub_weight_share": 0.003611083633715537,
+        "hub_source_admit_rate": 0.009152854224814058,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.9997722483421155,
+        "hub_weight_share": 0.0017952327786070973,
+        "hub_source_admit_rate": 0.004864890150156706,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       }
+      ],
+      "delta": -1.1609786142392555
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.04422393360083933,
+        "hub_weight_share": 0.20334876950302125,
+        "hub_source_admit_rate": 0.4794879391265027,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.09652914005199532,
+        "hub_weight_share": 0.19354287199152767,
+        "hub_source_admit_rate": 0.4588745263748772,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5635695803054331,
+        "hub_weight_share": 0.09831881496822405,
+        "hub_source_admit_rate": 0.2505106575398001,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9130552160238938,
+        "hub_weight_share": 0.02085910312519515,
+        "hub_source_admit_rate": 0.059017978263920294,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9903796306431163,
+        "hub_weight_share": 0.002820793004261642,
+        "hub_source_admit_rate": 0.009152854224814058,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0018710565442517,
+        "hub_weight_share": 0.001392873786355193,
+        "hub_source_admit_rate": 0.004864890150156706,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125309
+       }
+      ],
+      "delta": -0.9576471229434124
+     }
+    }
+   }
+  },
+  {
+   "id": 101,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.207599136238734,
+        "hub_weight_share": 0.27260915389101137,
+        "hub_source_admit_rate": 0.37310687350542643,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.2898273687854385,
+        "hub_weight_share": 0.2899264167016365,
+        "hub_source_admit_rate": 0.3953185357777914,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.0700415770143912,
+        "hub_weight_share": 0.4514016351722863,
+        "hub_source_admit_rate": 0.6047734379790299,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.887184775639762,
+        "hub_weight_share": 0.6192090489866978,
+        "hub_source_admit_rate": 0.819823410386903,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.355038803330577,
+        "hub_weight_share": 0.7267016763692274,
+        "hub_source_admit_rate": 0.94562818075909,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.4236108930111446,
+        "hub_weight_share": 0.7452706263221852,
+        "hub_source_admit_rate": 0.9671193819363542,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       }
+      ],
+      "delta": 2.2160117567724105
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.006153522631624128,
+        "hub_weight_share": 0.22859526137673614,
+        "hub_source_admit_rate": 0.37310687350542643,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.06941905478581226,
+        "hub_weight_share": 0.24475349359310106,
+        "hub_source_admit_rate": 0.3953185357777914,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.844823410710507,
+        "hub_weight_share": 0.4084236133976352,
+        "hub_source_admit_rate": 0.6047734379790299,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7108883578277367,
+        "hub_weight_share": 0.589072580276387,
+        "hub_source_admit_rate": 0.819823410386903,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.2264591574571235,
+        "hub_weight_share": 0.7074340719371706,
+        "hub_source_admit_rate": 0.94562818075909,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.3036902272466984,
+        "hub_weight_share": 0.7279817724724462,
+        "hub_source_admit_rate": 0.9671193819363542,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89394
+       }
+      ],
+      "delta": 2.3098437498783224
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.11671280634309833,
+        "hub_weight_share": 0.25051775549639976,
+        "hub_source_admit_rate": 0.48181985406830585,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.05746987614722656,
+        "hub_weight_share": 0.2382820805962321,
+        "hub_source_admit_rate": 0.45948556012017905,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.4867361356164018,
+        "hub_weight_share": 0.12614133045520812,
+        "hub_source_admit_rate": 0.2510883561223864,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9329939757205018,
+        "hub_weight_share": 0.029060206030456157,
+        "hub_source_admit_rate": 0.061637746029799496,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0227195885468026,
+        "hub_weight_share": 0.004714394220554266,
+        "hub_source_admit_rate": 0.010408363480286958,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0308117725189898,
+        "hub_weight_share": 0.002386880555110329,
+        "hub_source_admit_rate": 0.005426451652461831,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       }
+      ],
+      "delta": -1.1475245788620883
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.08671730062049857,
+        "hub_weight_share": 0.20902389699780988,
+        "hub_source_admit_rate": 0.48181985406830585,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.13941854352985653,
+        "hub_weight_share": 0.19787425650519885,
+        "hub_source_admit_rate": 0.45948556012017905,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.6034462177001974,
+        "hub_weight_share": 0.10103475762952713,
+        "hub_source_admit_rate": 0.2510883561223864,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9578251770934421,
+        "hub_weight_share": 0.022941207035474444,
+        "hub_source_admit_rate": 0.061637746029799496,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0265353263089667,
+        "hub_weight_share": 0.0037360898849253463,
+        "hub_source_admit_rate": 0.010408363480286958,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0326672495204965,
+        "hub_weight_share": 0.0018800170912065064,
+        "hub_source_admit_rate": 0.005426451652461831,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125204
+       }
+      ],
+      "delta": -0.945949948899998
+     }
+    }
+   }
+  },
+  {
+   "id": 102,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.2611597110299621,
+        "hub_weight_share": 0.2758053122404232,
+        "hub_source_admit_rate": 0.37897859129820033,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.3484136492583155,
+        "hub_weight_share": 0.29328876425659184,
+        "hub_source_admit_rate": 0.4014784760323974,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.1021710612917963,
+        "hub_weight_share": 0.4528195394749807,
+        "hub_source_admit_rate": 0.6091720841594049,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.9140933493968937,
+        "hub_weight_share": 0.6186442633587221,
+        "hub_source_admit_rate": 0.8232129958350624,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.38362767667906,
+        "hub_weight_share": 0.7236201378879934,
+        "hub_source_admit_rate": 0.9471621559315783,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.459091899898983,
+        "hub_weight_share": 0.7424887457497586,
+        "hub_source_admit_rate": 0.9690472897167535,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       }
+      ],
+      "delta": 2.1979321888690206
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.05788158263720988,
+        "hub_weight_share": 0.2307754321951645,
+        "hub_source_admit_rate": 0.37897859129820033,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.13739462923378443,
+        "hub_weight_share": 0.24702307240902643,
+        "hub_source_admit_rate": 0.4014784760323974,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.8741156039614234,
+        "hub_weight_share": 0.40622793824206443,
+        "hub_source_admit_rate": 0.6091720841594049,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7269314792534576,
+        "hub_weight_share": 0.5838018506124423,
+        "hub_source_admit_rate": 0.8232129958350624,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.236493550357526,
+        "hub_weight_share": 0.6982803731615066,
+        "hub_source_admit_rate": 0.9471621559315783,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.3216750814641323,
+        "hub_weight_share": 0.7195245910213579,
+        "hub_source_admit_rate": 0.9690472897167535,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89703
+       }
+      ],
+      "delta": 2.2637934988269226
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.13012302190373248,
+        "hub_weight_share": 0.2494264520434927,
+        "hub_source_admit_rate": 0.47962869042679085,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.07698254166698851,
+        "hub_weight_share": 0.23819155072055517,
+        "hub_source_admit_rate": 0.45825072617455853,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.4555669167503689,
+        "hub_weight_share": 0.12596511259218432,
+        "hub_source_admit_rate": 0.2506646994636298,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.8973349265637808,
+        "hub_weight_share": 0.028961868611242753,
+        "hub_source_admit_rate": 0.061367513486098944,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9748527943866538,
+        "hub_weight_share": 0.004617010319648191,
+        "hub_source_admit_rate": 0.010112653111408241,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.9860099697246248,
+        "hub_weight_share": 0.0023321269095344516,
+        "hub_source_admit_rate": 0.005056326555704121,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       }
+      ],
+      "delta": -1.1161329916283573
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.07852509729770317,
+        "hub_weight_share": 0.20780158357131237,
+        "hub_source_admit_rate": 0.47962869042679085,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.1254695857836845,
+        "hub_weight_share": 0.1975717797505774,
+        "hub_source_admit_rate": 0.45825072617455853,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5715752090629195,
+        "hub_weight_share": 0.10098756756082036,
+        "hub_source_admit_rate": 0.2506646994636298,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.918823429128359,
+        "hub_weight_share": 0.023023056543587248,
+        "hub_source_admit_rate": 0.061367513486098944,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9756361284437609,
+        "hub_weight_share": 0.003711917270081331,
+        "hub_source_admit_rate": 0.010112653111408241,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.985220415718958,
+        "hub_weight_share": 0.001852468010521982,
+        "hub_source_admit_rate": 0.005056326555704121,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124878
+       }
+      ],
+      "delta": -0.9066953184212548
+     }
+    }
+   }
+  },
+  {
+   "id": 103,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.27193205099630796,
+        "hub_weight_share": 0.2745720029071562,
+        "hub_source_admit_rate": 0.37509977282495244,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.35868904251597944,
+        "hub_weight_share": 0.2921933017590343,
+        "hub_source_admit_rate": 0.39760238226806655,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.130907750329958,
+        "hub_weight_share": 0.44884833740226443,
+        "hub_source_admit_rate": 0.6023055197396697,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.9769187387308178,
+        "hub_weight_share": 0.6178667220485409,
+        "hub_source_admit_rate": 0.8210536010314975,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.4358608755809605,
+        "hub_weight_share": 0.7229419268623491,
+        "hub_source_admit_rate": 0.9446644563148523,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.5054655792384803,
+        "hub_weight_share": 0.7430658511342321,
+        "hub_source_admit_rate": 0.968026647019095,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       }
+      ],
+      "delta": 2.233533528242172
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.040216622204491015,
+        "hub_weight_share": 0.2293663928135338,
+        "hub_source_admit_rate": 0.37509977282495244,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.11991880167425138,
+        "hub_weight_share": 0.24566973981182355,
+        "hub_source_admit_rate": 0.39760238226806655,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.8892648748385309,
+        "hub_weight_share": 0.4033744027267291,
+        "hub_source_admit_rate": 0.6023055197396697,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7871372002263533,
+        "hub_weight_share": 0.5843869243283495,
+        "hub_source_admit_rate": 0.8210536010314975,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.2863389924256348,
+        "hub_weight_share": 0.699069845634522,
+        "hub_source_admit_rate": 0.9446644563148523,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.367359478898663,
+        "hub_weight_share": 0.7217531725515637,
+        "hub_source_admit_rate": 0.968026647019095,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89206
+       }
+      ],
+      "delta": 2.327142856694172
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.13774962749742342,
+        "hub_weight_share": 0.2500000043589912,
+        "hub_source_admit_rate": 0.482608829127525,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.0759986866164501,
+        "hub_weight_share": 0.23789191963526468,
+        "hub_source_admit_rate": 0.46024436667280655,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.47321589897676297,
+        "hub_weight_share": 0.12544733398946256,
+        "hub_source_admit_rate": 0.25090563025726037,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9182405926766187,
+        "hub_weight_share": 0.029143697121372242,
+        "hub_source_admit_rate": 0.062058697120402774,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0124651677338552,
+        "hub_weight_share": 0.004952047197295727,
+        "hub_source_admit_rate": 0.010621968441087985,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0126680998684996,
+        "hub_weight_share": 0.0026307633538768037,
+        "hub_source_admit_rate": 0.005541229201203414,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       }
+      ],
+      "delta": -1.150417727365923
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.060726267578358285,
+        "hub_weight_share": 0.20924289493473697,
+        "hub_source_admit_rate": 0.482608829127525,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.11546736373299472,
+        "hub_weight_share": 0.19835469883789922,
+        "hub_source_admit_rate": 0.46024436667280655,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5807946719233485,
+        "hub_weight_share": 0.101180573133961,
+        "hub_source_admit_rate": 0.25090563025726037,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.935021023195198,
+        "hub_weight_share": 0.02320293180459875,
+        "hub_source_admit_rate": 0.062058697120402774,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.009726192162783,
+        "hub_weight_share": 0.003944516610605558,
+        "hub_source_admit_rate": 0.010621968441087985,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0081837423873974,
+        "hub_weight_share": 0.002088456616326819,
+        "hub_source_admit_rate": 0.005541229201203414,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125606
+       }
+      ],
+      "delta": -0.9474574748090391
+     }
+    }
+   }
+  },
+  {
+   "id": 104,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.2698243622375482,
+        "hub_weight_share": 0.2720247632887409,
+        "hub_source_admit_rate": 0.37692989411819583,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.35128455326466373,
+        "hub_weight_share": 0.2882493730086887,
+        "hub_source_admit_rate": 0.3983239268000684,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.1399334358662836,
+        "hub_weight_share": 0.44737074439567726,
+        "hub_source_admit_rate": 0.6077553368471789,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.966709477439047,
+        "hub_weight_share": 0.6145870003867442,
+        "hub_source_admit_rate": 0.8254427289830061,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.416512886043977,
+        "hub_weight_share": 0.7205225111176035,
+        "hub_source_admit_rate": 0.9493602002580966,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.504024855150249,
+        "hub_weight_share": 0.7408140051938947,
+        "hub_source_admit_rate": 0.970505465118087,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       }
+      ],
+      "delta": 2.234200492912701
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.04622129672210271,
+        "hub_weight_share": 0.22895907051051292,
+        "hub_source_admit_rate": 0.37692989411819583,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.12163027759014904,
+        "hub_weight_share": 0.24423130386020775,
+        "hub_source_admit_rate": 0.3983239268000684,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.9029752146381332,
+        "hub_weight_share": 0.4038718411102411,
+        "hub_source_admit_rate": 0.6077553368471789,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7674563660526204,
+        "hub_weight_share": 0.5812113902309146,
+        "hub_source_admit_rate": 0.8254427289830061,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.258878706302843,
+        "hub_weight_share": 0.6968330510128677,
+        "hub_source_admit_rate": 0.9493602002580966,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.3592346354945084,
+        "hub_weight_share": 0.7196096791458063,
+        "hub_source_admit_rate": 0.970505465118087,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89191
+       }
+      ],
+      "delta": 2.313013338772406
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.1436987439453251,
+        "hub_weight_share": 0.2466264030390429,
+        "hub_source_admit_rate": 0.47834942550181137,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.083529130912146,
+        "hub_weight_share": 0.23453414099931888,
+        "hub_source_admit_rate": 0.4558981295769392,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.4668711324087164,
+        "hub_weight_share": 0.12235658435118567,
+        "hub_source_admit_rate": 0.24716637902887262,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9108951379774968,
+        "hub_weight_share": 0.026411419832493604,
+        "hub_source_admit_rate": 0.05849153412006157,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0083691698790056,
+        "hub_weight_share": 0.004132253712031402,
+        "hub_source_admit_rate": 0.009251053376245783,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.013331184354137,
+        "hub_weight_share": 0.0020455339014710232,
+        "hub_source_admit_rate": 0.004586656715953792,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       }
+      ],
+      "delta": -1.1570299282994623
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.06517146615328635,
+        "hub_weight_share": 0.20401939376481626,
+        "hub_source_admit_rate": 0.47834942550181137,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.11923287446955919,
+        "hub_weight_share": 0.193128430700063,
+        "hub_source_admit_rate": 0.4558981295769392,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5873540061837893,
+        "hub_weight_share": 0.09699174467757032,
+        "hub_source_admit_rate": 0.24716637902887262,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9367065710636936,
+        "hub_weight_share": 0.020683490263456977,
+        "hub_source_admit_rate": 0.05849153412006157,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0151779544278916,
+        "hub_weight_share": 0.003261448203057105,
+        "hub_source_admit_rate": 0.009251053376245783,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0184313567050713,
+        "hub_weight_share": 0.0016133706674220343,
+        "hub_source_admit_rate": 0.004586656715953792,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124621
+       }
+      ],
+      "delta": -0.953259890551785
+     }
+    }
+   }
+  },
+  {
+   "id": 105,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.24995866713968912,
+        "hub_weight_share": 0.27053149335684396,
+        "hub_source_admit_rate": 0.3741950464396285,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.32720426173120626,
+        "hub_weight_share": 0.2869370298280431,
+        "hub_source_admit_rate": 0.3958204334365325,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.0769732062279285,
+        "hub_weight_share": 0.4452734791582679,
+        "hub_source_admit_rate": 0.6067956656346749,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.877952788234145,
+        "hub_weight_share": 0.6105712925216938,
+        "hub_source_admit_rate": 0.824938080495356,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.3318103721668297,
+        "hub_weight_share": 0.7138670791437118,
+        "hub_source_admit_rate": 0.946656346749226,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.4062772127761765,
+        "hub_weight_share": 0.7334524638226426,
+        "hub_source_admit_rate": 0.9681578947368421,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       }
+      ],
+      "delta": 2.1563185456364873
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.025120108464667272,
+        "hub_weight_share": 0.22370216774637786,
+        "hub_source_admit_rate": 0.3741950464396285,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.09432129932678807,
+        "hub_weight_share": 0.23887598747419944,
+        "hub_source_admit_rate": 0.3958204334365325,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.8280278057690627,
+        "hub_weight_share": 0.39674812794183323,
+        "hub_source_admit_rate": 0.6067956656346749,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.6723419839249654,
+        "hub_weight_share": 0.5739116837578886,
+        "hub_source_admit_rate": 0.824938080495356,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.166882308881509,
+        "hub_weight_share": 0.6875411236241173,
+        "hub_source_admit_rate": 0.946656346749226,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.250665251459412,
+        "hub_weight_share": 0.7093250666054504,
+        "hub_source_admit_rate": 0.9681578947368421,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89549
+       }
+      ],
+      "delta": 2.225545142994745
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.1694487403349151,
+        "hub_weight_share": 0.24960718702663762,
+        "hub_source_admit_rate": 0.48193498452012384,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.10499011679475455,
+        "hub_weight_share": 0.23655198913434208,
+        "hub_source_admit_rate": 0.4582043343653251,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.42636821020038623,
+        "hub_weight_share": 0.12362841966293092,
+        "hub_source_admit_rate": 0.24786377708978327,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.8648581178363322,
+        "hub_weight_share": 0.027567787139955665,
+        "hub_source_admit_rate": 0.05961300309597523,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.949210153288552,
+        "hub_weight_share": 0.0043942615553686564,
+        "hub_source_admit_rate": 0.009969040247678019,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.9573443080846861,
+        "hub_weight_share": 0.002392545188163074,
+        "hub_source_admit_rate": 0.005185758513931889,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       }
+      ],
+      "delta": -1.1267930484196012
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.028896879489458377,
+        "hub_weight_share": 0.20745020021486946,
+        "hub_source_admit_rate": 0.48193498452012384,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.08550046779253352,
+        "hub_weight_share": 0.19569911824880884,
+        "hub_source_admit_rate": 0.4582043343653251,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5303034858100543,
+        "hub_weight_share": 0.09893471051798088,
+        "hub_source_admit_rate": 0.24786377708978327,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.8762863035540922,
+        "hub_weight_share": 0.021921981423058304,
+        "hub_source_admit_rate": 0.05961300309597523,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9434096562014967,
+        "hub_weight_share": 0.003513005770655779,
+        "hub_source_admit_rate": 0.009969040247678019,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.950027580326112,
+        "hub_weight_share": 0.0019066384028741047,
+        "hub_source_admit_rate": 0.005185758513931889,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124564
+       }
+      ],
+      "delta": -0.9211307008366536
+     }
+    }
+   }
+  },
+  {
+   "id": 106,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.29665031497704497,
+        "hub_weight_share": 0.26498947090921093,
+        "hub_source_admit_rate": 0.3773935616196901,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.37650861574333416,
+        "hub_weight_share": 0.28171324631272304,
+        "hub_source_admit_rate": 0.4004839200730687,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.1413759218158221,
+        "hub_weight_share": 0.43880881835775587,
+        "hub_source_admit_rate": 0.6101238643100935,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.964691651670538,
+        "hub_weight_share": 0.6036139242994766,
+        "hub_source_admit_rate": 0.8292819715737016,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.414598004582412,
+        "hub_weight_share": 0.7021035823857741,
+        "hub_source_admit_rate": 0.9516079926931273,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.4991697860236783,
+        "hub_weight_share": 0.7230773801550728,
+        "hub_source_admit_rate": 0.972871632989889,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       }
+      ],
+      "delta": 2.2025194710466334
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.08201086941885562,
+        "hub_weight_share": 0.22075243996646457,
+        "hub_source_admit_rate": 0.3773935616196901,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.15321779402156094,
+        "hub_weight_share": 0.2362369813762356,
+        "hub_source_admit_rate": 0.4004839200730687,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.9045927561342451,
+        "hub_weight_share": 0.39314225578334494,
+        "hub_source_admit_rate": 0.6101238643100935,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7634788602041427,
+        "hub_weight_share": 0.5681959164056573,
+        "hub_source_admit_rate": 0.8292819715737016,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.2560634757776623,
+        "hub_weight_share": 0.676676402183543,
+        "hub_source_admit_rate": 0.9516079926931273,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.351846840708521,
+        "hub_weight_share": 0.7005183745039585,
+        "hub_source_admit_rate": 0.972871632989889,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89009
+       }
+      ],
+      "delta": 2.2698359712896656
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.168087435717237,
+        "hub_weight_share": 0.2399471991833544,
+        "hub_source_admit_rate": 0.47832775169452146,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.10596073194252151,
+        "hub_weight_share": 0.22792606338057803,
+        "hub_source_admit_rate": 0.4552373932411428,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.42609377586496877,
+        "hub_weight_share": 0.118851858895772,
+        "hub_source_admit_rate": 0.2446199945518932,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.8637926617966035,
+        "hub_weight_share": 0.024880368465681552,
+        "hub_source_admit_rate": 0.0557469514637781,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9500553555581289,
+        "hub_weight_share": 0.003849254990464722,
+        "hub_source_admit_rate": 0.008797090070024195,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.9468721706606571,
+        "hub_weight_share": 0.0019879381084177625,
+        "hub_source_admit_rate": 0.004486676174147131,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       }
+      ],
+      "delta": -1.1149596063778942
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.032863871063730093,
+        "hub_weight_share": 0.19936284137532648,
+        "hub_source_admit_rate": 0.47832775169452146,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.08901071120952625,
+        "hub_weight_share": 0.18848948277956065,
+        "hub_source_admit_rate": 0.4552373932411428,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5367324717950734,
+        "hub_weight_share": 0.09494266122687009,
+        "hub_source_admit_rate": 0.2446199945518932,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.8843522427674038,
+        "hub_weight_share": 0.019601222741917602,
+        "hub_source_admit_rate": 0.0557469514637781,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9506546406058672,
+        "hub_weight_share": 0.0030608584008722482,
+        "hub_source_admit_rate": 0.008797090070024195,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.9468324642417336,
+        "hub_weight_share": 0.0015638249780038649,
+        "hub_source_admit_rate": 0.004486676174147131,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124165
+       }
+      ],
+      "delta": -0.9139685931780035
+     }
+    }
+   }
+  },
+  {
+   "id": 107,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.23830983748712542,
+        "hub_weight_share": 0.27264731575547396,
+        "hub_source_admit_rate": 0.38200288908428587,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.3250995555616891,
+        "hub_weight_share": 0.28939681291416763,
+        "hub_source_admit_rate": 0.40436188920989824,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.1080933959155195,
+        "hub_weight_share": 0.4452464019582137,
+        "hub_source_admit_rate": 0.6117007913578696,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.9223909020442602,
+        "hub_weight_share": 0.6106068247812673,
+        "hub_source_admit_rate": 0.8291985931415651,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.3861055435812415,
+        "hub_weight_share": 0.7146291349144597,
+        "hub_source_admit_rate": 0.9509326717749027,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.4772322437291923,
+        "hub_weight_share": 0.7358892917083973,
+        "hub_source_admit_rate": 0.9716116065820877,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       }
+      ],
+      "delta": 2.2389224062420667
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.00903554852421047,
+        "hub_weight_share": 0.2291171658203189,
+        "hub_source_admit_rate": 0.38200288908428587,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.09073984515916797,
+        "hub_weight_share": 0.24483915334212533,
+        "hub_source_admit_rate": 0.40436188920989824,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.8684099299495265,
+        "hub_weight_share": 0.4011916409306426,
+        "hub_source_admit_rate": 0.6117007913578696,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7214133435208685,
+        "hub_weight_share": 0.5770672253659402,
+        "hub_source_admit_rate": 0.8291985931415651,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.2173431005321005,
+        "hub_weight_share": 0.6889068713818107,
+        "hub_source_admit_rate": 0.9509326717749027,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.320556134041438,
+        "hub_weight_share": 0.7126113218273323,
+        "hub_source_admit_rate": 0.9716116065820877,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89714
+       }
+      ],
+      "delta": 2.3115205855172274
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.08198025542503176,
+        "hub_weight_share": 0.2423489183614864,
+        "hub_source_admit_rate": 0.4759609345559603,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.02564874079463778,
+        "hub_weight_share": 0.23063743739464293,
+        "hub_source_admit_rate": 0.45407298078130887,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5275801755952131,
+        "hub_weight_share": 0.11914205293589539,
+        "hub_source_admit_rate": 0.2437036804421555,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9587697638125735,
+        "hub_weight_share": 0.026045649751215302,
+        "hub_source_admit_rate": 0.05790729807813089,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0464659335844573,
+        "hub_weight_share": 0.00399441863443593,
+        "hub_source_admit_rate": 0.009122597663610099,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0503323171162424,
+        "hub_weight_share": 0.002182122586699828,
+        "hub_source_admit_rate": 0.004851777414897626,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       }
+      ],
+      "delta": -1.1323125725412742
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.11407386620284242,
+        "hub_weight_share": 0.2013215694602818,
+        "hub_source_admit_rate": 0.4759609345559603,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.1644602508043776,
+        "hub_weight_share": 0.19065206048884048,
+        "hub_source_admit_rate": 0.45407298078130887,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.6348928198295781,
+        "hub_weight_share": 0.09478099535258709,
+        "hub_source_admit_rate": 0.2437036804421555,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9731271340816701,
+        "hub_weight_share": 0.020449546581813832,
+        "hub_source_admit_rate": 0.05790729807813089,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.041633519197858,
+        "hub_weight_share": 0.003174560722005515,
+        "hub_source_admit_rate": 0.009122597663610099,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0446677955256645,
+        "hub_weight_share": 0.001711572463627596,
+        "hub_source_admit_rate": 0.004851777414897626,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124926
+       }
+      ],
+      "delta": -0.930593929322822
+     }
+    }
+   }
+  },
+  {
+   "id": 108,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.27292783132720044,
+        "hub_weight_share": 0.28127460021649286,
+        "hub_source_admit_rate": 0.373343912334017,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.35347094093030285,
+        "hub_weight_share": 0.2986092604908446,
+        "hub_source_admit_rate": 0.39484124013832544,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.130525685068773,
+        "hub_weight_share": 0.4628816047182349,
+        "hub_source_admit_rate": 0.6000389227383643,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.97537290568475,
+        "hub_weight_share": 0.6355894980785267,
+        "hub_source_admit_rate": 0.816164912648393,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.4499857599868413,
+        "hub_weight_share": 0.7440167420650597,
+        "hub_source_admit_rate": 0.9407027051303163,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.5301266882681688,
+        "hub_weight_share": 0.766153990164424,
+        "hub_source_admit_rate": 0.9632479528136648,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       }
+      ],
+      "delta": 2.2571988569409682
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.05462488019174235,
+        "hub_weight_share": 0.2335250487292282,
+        "hub_source_admit_rate": 0.373343912334017,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.12847764165847897,
+        "hub_weight_share": 0.2496953299559345,
+        "hub_source_admit_rate": 0.39484124013832544,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.881970442704068,
+        "hub_weight_share": 0.4138944544828652,
+        "hub_source_admit_rate": 0.6000389227383643,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7621030173765713,
+        "hub_weight_share": 0.5987946823995692,
+        "hub_source_admit_rate": 0.816164912648393,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.283673075000654,
+        "hub_weight_share": 0.718711668507263,
+        "hub_source_admit_rate": 0.9407027051303163,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.3761460719350693,
+        "hub_weight_share": 0.7435993836351871,
+        "hub_source_admit_rate": 0.9632479528136648,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89093
+       }
+      ],
+      "delta": 2.321521191743327
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.15940948412956762,
+        "hub_weight_share": 0.256392679316154,
+        "hub_source_admit_rate": 0.48198326322250334,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.09971153972833702,
+        "hub_weight_share": 0.2439138102773597,
+        "hub_source_admit_rate": 0.4599919160466474,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.4413420920116636,
+        "hub_weight_share": 0.1297878643282356,
+        "hub_source_admit_rate": 0.25365649186365063,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.889414036271417,
+        "hub_weight_share": 0.03076791073272019,
+        "hub_source_admit_rate": 0.06411772631326816,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9768804789657523,
+        "hub_weight_share": 0.004934228636736146,
+        "hub_source_admit_rate": 0.011137891285797692,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.9874336061347964,
+        "hub_weight_share": 0.0025098746161675897,
+        "hub_source_admit_rate": 0.005748589050734293,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       }
+      ],
+      "delta": -1.146843090264364
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.04790742826875122,
+        "hub_weight_share": 0.2137926464194221,
+        "hub_source_admit_rate": 0.48198326322250334,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.10170801193655056,
+        "hub_weight_share": 0.20234172992253985,
+        "hub_source_admit_rate": 0.4599919160466474,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.5607933453990741,
+        "hub_weight_share": 0.10367965104983151,
+        "hub_source_admit_rate": 0.25365649186365063,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9144383010465954,
+        "hub_weight_share": 0.024207906842745555,
+        "hub_source_admit_rate": 0.06411772631326816,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -0.9816549294802813,
+        "hub_weight_share": 0.0038769460590118506,
+        "hub_source_admit_rate": 0.011137891285797692,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -0.9902209215647101,
+        "hub_weight_share": 0.001987940717081682,
+        "hub_source_admit_rate": 0.005748589050734293,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 125442
+       }
+      ],
+      "delta": -0.9423134932959589
+     }
+    }
+   }
+  },
+  {
+   "id": 109,
+   "N": 5000,
+   "p_edge": 0.01,
+   "points": {
+    "E": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.2542211414922305,
+        "hub_weight_share": 0.2596020517166722,
+        "hub_source_admit_rate": 0.38003577347839645,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.3386266293415682,
+        "hub_weight_share": 0.276837377265561,
+        "hub_source_admit_rate": 0.40319007532122286,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 1.1292088072868376,
+        "hub_weight_share": 0.4309119005895321,
+        "hub_source_admit_rate": 0.6156976648779927,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.9537918658805538,
+        "hub_weight_share": 0.5913039423547614,
+        "hub_source_admit_rate": 0.8361968525902952,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.40692360594371,
+        "hub_weight_share": 0.6872258771240682,
+        "hub_source_admit_rate": 0.9574984820886461,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.461395043667466,
+        "hub_weight_share": 0.7026775568501459,
+        "hub_source_admit_rate": 0.9770097966819278,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       }
+      ],
+      "delta": 2.2071739021752355
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.024742923050361475,
+        "hub_weight_share": 0.21441436209754797,
+        "hub_source_admit_rate": 0.38003577347839645,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.10241213279975818,
+        "hub_weight_share": 0.2303689586437764,
+        "hub_source_admit_rate": 0.40319007532122286,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.4,
+        "b_x02": 0.8844462604489498,
+        "hub_weight_share": 0.38328594607824423,
+        "hub_source_admit_rate": 0.6156976648779927,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.6,
+        "b_x02": 1.7526834483159568,
+        "hub_weight_share": 0.5533222125504597,
+        "hub_source_admit_rate": 0.8361968525902952,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 0.8,
+        "b_x02": 2.246768489089607,
+        "hub_weight_share": 0.6585572823568017,
+        "hub_source_admit_rate": 0.9574984820886461,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       },
+       {
+        "ps": 1.0,
+        "b_x02": 2.308213841745501,
+        "hub_weight_share": 0.6760929499126941,
+        "hub_source_admit_rate": 0.9770097966819278,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 89442
+       }
+      ],
+      "delta": 2.28347091869514
+     }
+    },
+    "F": {
+     "row": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": 0.12011455281871804,
+        "hub_weight_share": 0.23346104357266143,
+        "hub_source_admit_rate": 0.4784456587735276,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.1,
+        "b_x02": 0.06177453738332546,
+        "hub_weight_share": 0.22217701481925467,
+        "hub_source_admit_rate": 0.45607902984952164,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.4884797951165805,
+        "hub_weight_share": 0.11549638346503795,
+        "hub_source_admit_rate": 0.24442475262147392,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9457359827181925,
+        "hub_weight_share": 0.024262474817232104,
+        "hub_source_admit_rate": 0.05462839889069397,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0523677613381803,
+        "hub_weight_share": 0.003347470464228355,
+        "hub_source_admit_rate": 0.008155696680286845,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0644467507606385,
+        "hub_weight_share": 0.001573612222417446,
+        "hub_source_admit_rate": 0.0039055448891514464,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       }
+      ],
+      "delta": -1.1845613035793565
+     },
+     "unnormalized": {
+      "rows": [
+       {
+        "ps": 0.05,
+        "b_x02": -0.08408432884095629,
+        "hub_weight_share": 0.19402522723550444,
+        "hub_source_admit_rate": 0.4784456587735276,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.1,
+        "b_x02": -0.13672174624920203,
+        "hub_weight_share": 0.18384106781110476,
+        "hub_source_admit_rate": 0.45607902984952164,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.4,
+        "b_x02": -0.6076325812427421,
+        "hub_weight_share": 0.09230899780732968,
+        "hub_source_admit_rate": 0.24442475262147392,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.6,
+        "b_x02": -0.9745445004557703,
+        "hub_weight_share": 0.019064887527360644,
+        "hub_source_admit_rate": 0.05462839889069397,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 0.8,
+        "b_x02": -1.0585215923432694,
+        "hub_weight_share": 0.002616273921683214,
+        "hub_source_admit_rate": 0.008155696680286845,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       },
+       {
+        "ps": 1.0,
+        "b_x02": -1.0674661172038407,
+        "hub_weight_share": 0.0012535340439740568,
+        "hub_source_admit_rate": 0.0039055448891514464,
+        "K": 1,
+        "settled": true,
+        "n_admitted": 124531
+       }
+      ],
+      "delta": -0.9833817883628844
+     }
+    }
+   }
+  }
+ ],
+ "data_sha256": "5487c8c24b59def3ee9c1c7247d56b2d9940cf23eaf7a238ddb6f924693a23d4"
+}

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Trust-distrust gating under a row-normalized Laplacian</title>
+  <meta name="description" content="Does the prestige-bias sign reversal in Regimes of Influence under Trust-Distrust Gating hold when each receiver averages over its admitted sources?">
+  <script type="module" crossorigin src="/gated-credence-row-laplacian/assets/main-CMSIZNS-.js"></script>
+  <link rel="stylesheet" crossorigin href="/gated-credence-row-laplacian/assets/main-CwdP-676.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <p class="kicker">Relay log, one independent study</p>
+  </header>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" class="error" hidden>
+      <p>The saved results could not be loaded. The file data.json was missing, unreadable or not in the expected shape.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <section class="first" aria-labelledby="q-title">
+        <div class="first-left">
+          <h1 id="q-title">Does the E and F sign reversal survive a row-normalized Laplacian?</h1>
+          <p class="lede">In the gated trust-distrust model, a tie from one person to another is admitted only if net trust is high enough and uncertainty low enough. Beliefs then flow along admitted ties until the network settles on a consensus belief b*. The paper's Fig. 3(a) shows that raising prestige bias p_s pushes b* up at the Evaluative point E and down at the Friction-averse point F. It uses an unnormalized Laplacian, where each admitted tie adds one unit of pull. We asked whether the reversal still holds when each receiver averages over its admitted sources instead.</p>
+          <h2 class="small-h">What the paper showed, unnormalized Laplacian (our fresh baseline on its code)</h2>
+          <p data-claim="C9"></p>
+        </div>
+        <div class="first-right">
+          <h2 class="small-h">Our result, row-normalized Laplacian at E and F</h2>
+          <p class="finding" data-claim="C1"></p>
+          <ul class="tight">
+            <li data-claim="C2"></li>
+            <li data-claim="C3"></li>
+          </ul>
+          <h2 class="small-h">Control, the paper's unnormalized Laplacian on the same realizations</h2>
+          <p data-claim="C5"></p>
+          <div class="saved">
+            <h2 class="small-h">Saved example: realization 100 at point F</h2>
+            <p id="saved-example"></p>
+            <a class="action" href="#log">Open the realization log</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="strip-section" aria-labelledby="strip-title">
+        <h2 id="strip-title">Delta at x = <span>0.2</span> for each of the <span>10</span> evaluation realizations, both Laplacians</h2>
+        <p class="note">Delta is b* at p_s = <span>1</span> minus b* at p_s = <span>0.05</span>. E sits right of zero, F left of zero. Filled red dot: row-normalized (our run). Hollow ring: unnormalized (the paper's form).</p>
+        <div class="scroll-region" tabindex="0" role="region" aria-label="Relay strip chart">
+          <div id="strip"></div>
+        </div>
+        <details>
+          <summary>The same values as a table</summary>
+          <div class="scroll-region" tabindex="0" role="region" aria-label="Relay strip table">
+            <table id="strip-table"></table>
+          </div>
+        </details>
+      </section>
+
+      <section id="log" class="app-section" aria-labelledby="log-title" tabindex="-1">
+        <h2 id="log-title">Realization log: one network, both Laplacians, x = <span>0.2</span></h2>
+        <p class="note">Pick a realization and a point. The table lists b* at each prestige bias level under both Laplacians, the hubs' weight share, and whether the cell settled. Export saves the selection with its provenance; tools/check_export.py checks it against the data.</p>
+        <div class="controls">
+          <label for="real-select">Realization</label>
+          <select id="real-select"></select>
+          <div class="seg" role="group" aria-label="Point">
+            <button type="button" data-point="E" aria-pressed="false">Point E</button>
+            <button type="button" data-point="F" aria-pressed="true">Point F</button>
+          </div>
+        </div>
+        <p id="compare" class="compare" aria-live="polite"></p>
+        <div class="scroll-region" tabindex="0" role="region" aria-label="Evidence table for the selected realization">
+          <table id="evidence"></table>
+        </div>
+        <div class="controls">
+          <button id="play" type="button">Walk p_s levels</button>
+          <button id="pause" type="button">Pause</button>
+          <button id="reset" type="button">Reset</button>
+          <span id="playstate" class="playstate">paused</span>
+          <button id="export" type="button" class="primary">Export this realization</button>
+        </div>
+      </section>
+
+      <section class="disclosures" aria-label="Details">
+        <details>
+          <summary>The paper: what it set out to do and its method</summary>
+          <p>Masoumi, Biswas and Lin, "Regimes of Influence under Trust-Distrust Gating" (arXiv v<span>2</span>), study how trust and distrust together decide which social ties carry influence. Each tie gets a net trust score and an uncertainty score that grows when trust and distrust conflict. A tie is kept only if net trust clears one threshold and uncertainty stays under another. Points in that threshold plane are named regimes; E (Evaluative) and F (Friction-averse) are two of them.</p>
+          <p>Prestige bias p_s ties trust to a node's degree, so high-degree nodes (hubs) are trusted more as p_s rises. Hubs are seeded with the most positive beliefs. Beliefs then follow the Laplacian dynamics on the admitted ties until they settle. The paper reports the long-run belief b* across the regimes, for synthetic networks and for two empirical ones, and explains the F result by the uncertainty gate removing hub ties.</p>
+        </details>
+        <details>
+          <summary>Reproduction: Fig. 3(a), unnormalized Laplacian, development realizations</summary>
+          <p data-claim="C9"></p>
+          <p>The baseline ran the authors' released code unchanged on realizations separate from the evaluation cohort. Levels were compared with values read off the plotted figure, because no per-realization outputs are released.</p>
+        </details>
+        <details>
+          <summary>Extension: row-normalized Laplacian at E and F, evaluation realizations</summary>
+          <p>The row-normalized form divides each receiver's pull by its number of admitted sources, so every receiver moves at the same rate. Same networks, same gate, same admitted ties and same starting beliefs as the control.</p>
+          <ul>
+            <li data-claim="C4"></li>
+            <li data-claim="C6"></li>
+            <li data-claim="C10"></li>
+          </ul>
+          <h3>Mechanism at point F, both Laplacians</h3>
+          <p data-claim="C7"></p>
+          <h3>Mechanism at point E, row-normalized Laplacian</h3>
+          <p data-claim="C8"></p>
+        </details>
+        <details>
+          <summary>Methods and limits</summary>
+          <p>For each realization the admitted-tie matrix is built with the paper's gate, then the long-run weight vector is computed under each Laplacian with a matrix exponential, and b* is that weight vector applied to the starting beliefs. A cell counts as settled when b* moves less than a set tolerance between the horizon and twice the horizon. Intervals are 95% t intervals over realizations; the comparison between Laplacians is paired within realization.</p>
+          <p data-claim="C13"></p>
+        </details>
+        <details>
+          <summary>Evidence: validator and clean rerun</summary>
+          <ul>
+            <li data-claim="C11"></li>
+            <li data-claim="C12"></li>
+          </ul>
+        </details>
+        <details>
+          <summary>What the application does</summary>
+          <p>The realization log reads the projected data file, which is built only from the validated per-realization results and checked field by field against them. It shows one realization at one point, compares the two Laplacians row by row, and exports a JSON file carrying the package version, the data file hash and the claim ids it rests on. No text from people or models is shown, so nothing needed redaction.</p>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: <a href="https://arxiv.org/abs/2606.24095">arXiv 2606.24095</a>, arXiv distribution license.</li>
+            <li>Model code: <a href="https://github.com/RahaMasoumi/Gated-Network-Credence">Gated-Network-Credence</a>, MIT license; one file copied unchanged with its notice.</li>
+            <li>Design review checklist: unslop by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of "Regimes of Influence under Trust-Distrust Gating"; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/gated-credence-row-laplacian">Source and supplied research evidence</a></p></body>
+</html>
